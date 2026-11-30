@@ -7,7 +7,7 @@ Programa en Python que decide qué campañas de publicidad contratar con un pres
 ```bash
 python presupuesto.py
 ```
-Solo usa Python 3, sin librerías externas.
+
 
 ## Resultado
 
